@@ -1,0 +1,14 @@
+{
+  "name": "icon_inventory_box",
+  "version": "1.0",
+  "offlineReady": true,
+  "durationMs": 2400,
+  "viewBox": 48,
+  "layers": [
+    { "type": "circle", "cx": 24, "cy": 24, "r": 20, "stroke": 0, "alpha": 0.12, "anim": "pulse", "min": 0.93, "max": 1.05, "colorRole": "primary" },
+    { "type": "rect", "x": 11, "y": 24, "w": 12, "h": 12, "rx": 2.5, "stroke": 2.2, "alpha": 0.95, "anim": "floatY", "amp": 1.0, "phase": 0.0, "colorRole": "tertiary" },
+    { "type": "rect", "x": 25, "y": 24, "w": 12, "h": 12, "rx": 2.5, "stroke": 2.2, "alpha": 0.95, "anim": "floatY", "amp": 1.0, "phase": 0.4, "colorRole": "emerald" },
+    { "type": "rect", "x": 18, "y": 11, "w": 12, "h": 12, "rx": 2.5, "stroke": 2.4, "alpha": 1.0, "anim": "floatY", "amp": 1.8, "phase": 0.7, "colorRole": "primary" },
+    { "type": "line", "x1": 21, "y1": 15, "x2": 27, "y2": 15, "stroke": 1.8, "alpha": 0.9, "anim": "floatY", "amp": 1.8, "phase": 0.7, "colorRole": "gold" }
+  ]
+}

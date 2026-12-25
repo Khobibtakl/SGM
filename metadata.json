@@ -1,0 +1,6 @@
+{
+  "name": "Spin Ghar Mobile",
+  "description": "Comprehensive mobile shop ledger, daily sales, debtors management, customer profiles, PDF/Word/Image invoices, inventory analytics, and multi-language support in Pashto, Dari, and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

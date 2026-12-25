@@ -1,0 +1,16 @@
+{
+  "name": "icon_customers_group",
+  "version": "1.0",
+  "offlineReady": true,
+  "durationMs": 2600,
+  "viewBox": 48,
+  "layers": [
+    { "type": "ring", "cx": 24, "cy": 24, "r": 19, "stroke": 1.4, "alpha": 0.3, "anim": "radar", "phase": 0.0, "colorRole": "tertiary" },
+    { "type": "circle", "cx": 24, "cy": 17, "r": 5.5, "stroke": 2.3, "alpha": 1.0, "anim": "floatY", "amp": 1.2, "colorRole": "primary" },
+    { "type": "arc", "cx": 24, "cy": 34, "r": 10.5, "start": 200, "sweep": 140, "stroke": 2.6, "alpha": 1.0, "anim": "floatY", "amp": 1.2, "colorRole": "primary" },
+    { "type": "circle", "cx": 12, "cy": 20, "r": 3.5, "stroke": 2.0, "alpha": 0.8, "anim": "floatY", "amp": 1.8, "phase": 0.35, "colorRole": "tertiary" },
+    { "type": "arc", "cx": 12, "cy": 32, "r": 6.5, "start": 205, "sweep": 115, "stroke": 2.0, "alpha": 0.75, "anim": "floatY", "amp": 1.8, "phase": 0.35, "colorRole": "tertiary" },
+    { "type": "circle", "cx": 36, "cy": 20, "r": 3.5, "stroke": 2.0, "alpha": 0.8, "anim": "floatY", "amp": 1.8, "phase": 0.7, "colorRole": "emerald" },
+    { "type": "arc", "cx": 36, "cy": 32, "r": 6.5, "start": 220, "sweep": 115, "stroke": 2.0, "alpha": 0.75, "anim": "floatY", "amp": 1.8, "phase": 0.7, "colorRole": "emerald" }
+  ]
+}

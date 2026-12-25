@@ -1,0 +1,15 @@
+{
+  "name": "icon_analytics_bars",
+  "version": "1.0",
+  "offlineReady": true,
+  "durationMs": 1800,
+  "viewBox": 48,
+  "layers": [
+    { "type": "circle", "cx": 24, "cy": 24, "r": 20, "stroke": 0, "alpha": 0.12, "anim": "pulse", "min": 0.94, "max": 1.04, "colorRole": "primary" },
+    { "type": "rect", "x": 10, "y": 24, "w": 6, "h": 14, "rx": 2.5, "stroke": 0, "alpha": 0.95, "anim": "barWave", "min": 0.45, "max": 1.0, "phase": 0.0, "colorRole": "tertiary" },
+    { "type": "rect", "x": 19, "y": 17, "w": 6, "h": 21, "rx": 2.5, "stroke": 0, "alpha": 0.95, "anim": "barWave", "min": 0.55, "max": 1.0, "phase": 0.25, "colorRole": "primary" },
+    { "type": "rect", "x": 28, "y": 21, "w": 6, "h": 17, "rx": 2.5, "stroke": 0, "alpha": 0.95, "anim": "barWave", "min": 0.4, "max": 1.0, "phase": 0.5, "colorRole": "emerald" },
+    { "type": "rect", "x": 37, "y": 12, "w": 4, "h": 26, "rx": 2.0, "stroke": 0, "alpha": 0.95, "anim": "barWave", "min": 0.6, "max": 1.0, "phase": 0.75, "colorRole": "gold" },
+    { "type": "polyline", "points": [[11,19],[21,12],[30,15],[38,8]], "stroke": 2.0, "alpha": 0.9, "anim": "drawProgress", "colorRole": "emerald" }
+  ]
+}

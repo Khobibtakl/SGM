@@ -1,0 +1,13 @@
+{
+  "name": "icon_warning_alert",
+  "version": "1.0",
+  "offlineReady": true,
+  "durationMs": 1600,
+  "viewBox": 48,
+  "layers": [
+    { "type": "ring", "cx": 24, "cy": 26, "r": 19, "stroke": 1.5, "alpha": 0.45, "anim": "radar", "phase": 0.0, "colorRole": "rose" },
+    { "type": "polygon", "points": [[24,9],[41,37],[7,37]], "stroke": 2.6, "alpha": 1.0, "anim": "pulse", "min": 0.96, "max": 1.04, "colorRole": "amber" },
+    { "type": "line", "x1": 24, "y1": 19, "x2": 24, "y2": 28, "stroke": 3.0, "alpha": 1.0, "anim": "fade", "min": 0.45, "max": 1.0, "colorRole": "rose" },
+    { "type": "circle", "cx": 24, "cy": 32.5, "r": 2.0, "stroke": 0, "alpha": 1.0, "anim": "fade", "min": 0.45, "max": 1.0, "colorRole": "rose" }
+  ]
+}

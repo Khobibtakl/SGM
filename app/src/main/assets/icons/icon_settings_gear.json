@@ -1,0 +1,18 @@
+{
+  "name": "icon_settings_gear",
+  "version": "1.0",
+  "offlineReady": true,
+  "durationMs": 4200,
+  "viewBox": 48,
+  "layers": [
+    { "type": "circle", "cx": 24, "cy": 24, "r": 20, "stroke": 0, "alpha": 0.12, "anim": "pulse", "min": 0.94, "max": 1.04, "colorRole": "primary" },
+    { "type": "arc", "cx": 24, "cy": 24, "r": 15, "start": 0, "sweep": 32, "stroke": 4.2, "alpha": 1.0, "anim": "rotate", "speed": 1.0, "colorRole": "tertiary" },
+    { "type": "arc", "cx": 24, "cy": 24, "r": 15, "start": 60, "sweep": 32, "stroke": 4.2, "alpha": 1.0, "anim": "rotate", "speed": 1.0, "colorRole": "primary" },
+    { "type": "arc", "cx": 24, "cy": 24, "r": 15, "start": 120, "sweep": 32, "stroke": 4.2, "alpha": 1.0, "anim": "rotate", "speed": 1.0, "colorRole": "tertiary" },
+    { "type": "arc", "cx": 24, "cy": 24, "r": 15, "start": 180, "sweep": 32, "stroke": 4.2, "alpha": 1.0, "anim": "rotate", "speed": 1.0, "colorRole": "primary" },
+    { "type": "arc", "cx": 24, "cy": 24, "r": 15, "start": 240, "sweep": 32, "stroke": 4.2, "alpha": 1.0, "anim": "rotate", "speed": 1.0, "colorRole": "tertiary" },
+    { "type": "arc", "cx": 24, "cy": 24, "r": 15, "start": 300, "sweep": 32, "stroke": 4.2, "alpha": 1.0, "anim": "rotate", "speed": 1.0, "colorRole": "primary" },
+    { "type": "ring", "cx": 24, "cy": 24, "r": 10.5, "stroke": 3.0, "alpha": 1.0, "anim": "pulse", "min": 0.96, "max": 1.04, "colorRole": "primary" },
+    { "type": "circle", "cx": 24, "cy": 24, "r": 4.2, "stroke": 0, "alpha": 1.0, "anim": "fade", "min": 0.6, "max": 1.0, "colorRole": "tertiary" }
+  ]
+}

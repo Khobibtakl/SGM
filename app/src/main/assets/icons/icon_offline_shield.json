@@ -1,0 +1,12 @@
+{
+  "name": "icon_offline_shield",
+  "version": "1.0",
+  "offlineReady": true,
+  "durationMs": 2600,
+  "viewBox": 48,
+  "layers": [
+    { "type": "ring", "cx": 24, "cy": 24, "r": 20, "stroke": 1.4, "alpha": 0.4, "anim": "radar", "phase": 0.0, "colorRole": "emerald" },
+    { "type": "polygon", "points": [[24,8],[38,14],[36,29],[24,40],[12,29],[10,14]], "stroke": 2.5, "alpha": 1.0, "anim": "pulse", "min": 0.96, "max": 1.04, "colorRole": "emerald" },
+    { "type": "polyline", "points": [[17,24],[22,29],[31,19]], "stroke": 2.8, "alpha": 1.0, "anim": "drawProgress", "colorRole": "white" }
+  ]
+}
